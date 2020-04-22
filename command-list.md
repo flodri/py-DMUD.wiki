@@ -35,7 +35,7 @@ with explanations of what they do and how to modify them :
   
 - "**!admin**" : Add a admin to your game, if he's already admin remove him  
   
-- "**!create inst,x,y,z**" : create a room at inst,x,y,z , it's a 3 step command in that it'll prompt you to enter a desc and exits.  
+- "**!create inst,x,y,z**" : create a room at inst,x,y,z , it's a 3 steps command in that it'll prompt you to enter a desc and exits.  
   
 - "**!desc inst,x,y,z**" : change the description of the room at inst,x,y,z  
   
