@@ -43,6 +43,6 @@ with explanations of how they're made and how to modify them :
   
 - "**!look**" :  
   
-### discord server command : ###  
+### discord server commands : ###  
   
-- "**!who**" :  
+- "**!who**" : return a list of who's online  
