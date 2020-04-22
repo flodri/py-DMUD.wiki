@@ -33,15 +33,15 @@ with explanations of what they do and how to modify them :
   
 - "**!save quit**" : Save everything, then disconnect your bot.  
   
-- "**!admin**" : Add a admin to your game, if he's already admin remove him  
+- "**!admin pseudo**" : Add a admin to your game, if he's already admin remove him  
   
 - "**!create inst,x,y,z**" : create a room at inst,x,y,z , it's a 3 steps command in that it'll prompt you to enter a desc and exits.  
   
 - "**!desc inst,x,y,z**" : change the description of the room at inst,x,y,z  
   
-- "**!exits**" : change the exits of the room at inst,x,y,z  
+- "**!exits inst,x,y,z**" : change the exits of the room at inst,x,y,z  
   
-- "**!look**" : return what a player would see of the room  
+- "**!look inst,x,y,z**" : return what a player would see of the room  
   
 ### discord server commands : ###  
   
