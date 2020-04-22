@@ -1,5 +1,5 @@
-py-DMUD come with a few basic commands, here is the full list
-with explanations of how they're made and how to modify them :
+py-DMUD come with a few basic commands, here is the full list  
+with explanations of what they do and how to modify them :
 
 ### in-game commands : ###
 
@@ -27,21 +27,21 @@ with explanations of how they're made and how to modify them :
 
 ### admins commands : ###  
   
-- "**!quit**" :  
+- "**!quit**" : Disconnect your bot  
   
-- "**!save**" : 
+- "**!save**" : Save everything.  
   
-- "**!save quit**" :  
+- "**!save quit**" : Save everything, then disconnect your bot.  
   
-- "**!admin**" :  
+- "**!admin**" : Add a admin to your game, if he's already admin remove him  
   
-- "**!create**" :  
+- "**!create inst,x,y,z**" : create a room at inst,x,y,z , it's a 3 step command in that it'll prompt you to enter a desc and exits.  
   
-- "**!desc**" :  
+- "**!desc inst,x,y,z**" : change the description of the room at inst,x,y,z  
   
-- "**!exits**" :  
+- "**!exits**" : change the exits of the room at inst,x,y,z  
   
-- "**!look**" :  
+- "**!look**" : return what a player would see of the room  
   
 ### discord server commands : ###  
   
