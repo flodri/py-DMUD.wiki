@@ -22,6 +22,8 @@ with explanations of what they do and how to modify them :
    everyone, but just want a number of people online `return len(connected)`
    after the elif will do the job.  
 
+- "**help**" : return a link to the default command list of py-DMUD  
+
 - "**north/east/south/west/up**" and all abbreviations : if possible, move the player in said direction  
    TODO  
 
