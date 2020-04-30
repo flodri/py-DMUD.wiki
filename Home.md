@@ -5,3 +5,5 @@ MUD where you emulate a terminal interface through private message with a bot on
 example :
 
 ![](https://cdn.discordapp.com/attachments/574679631068790784/702366279859961939/unknown.png)
+
+If you want to test it for yourself, there is a test instance up through the py-DMUD bot on my server : https://discord.gg/gbEdcxW
