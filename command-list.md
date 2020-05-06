@@ -25,7 +25,7 @@ with explanations of what they do and how to modify them :
 - "**help**" : return a link to the default command list of py-DMUD  
 
 - "**north/east/south/west/up**" and all abbreviations : if possible, move the player in said direction  
-   TODO  
+   TODO
 
 ### admins commands : ###  
   
@@ -44,6 +44,8 @@ with explanations of what they do and how to modify them :
 - "**!exits inst,x,y,z**" : change the exits of the room at inst,x,y,z  
   
 - "**!look inst,x,y,z**" : return what a player would see of the room  
+
+- "**!del inst,x,y,z**" : delete a room and all exits leading to it  
   
 ### discord server commands : ###  
   
