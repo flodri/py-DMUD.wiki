@@ -1,15 +1,15 @@
 py-DMUD come with a few basic commands, here is the full list  
-with explanations of what they do and how to modify them :
+with explanations of what they do (and sometimes how to modify them) :
 
-### in-game commands : ###
+### in-game commands : ###  
+- "**link start**" : it's the login command  
 
 - "**logout**" : disconnect the player  
     the default logout command assume a game where the charactere
     disapear from the room, that's what `world[p.inst][p.x,p.y,p.z].players.discard(player_id)`
     does, if you want charactere to stay you can remove this line.  
 
-- "**-**" : send what folows to others in the room  
-   TODO  
+- "**-**" : send what folows to others in the room
 
 - "**look**" : return the room description  
    if you want to make it possible to look at specific stuff instead of
