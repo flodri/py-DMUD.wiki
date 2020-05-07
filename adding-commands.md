@@ -9,7 +9,9 @@ you can put False if you don't want any.
 For example, if you want a "potato" command which make the bot send a  
 potato emoji, you would do it like this :  
 
-`elif text=='potato':return '🥔',False`  
+```python
+elif text=='potato':return '🥔',False
+```  
 
 ### admins commands : ###  
   
