@@ -11,7 +11,7 @@ Once the installator is downloaded, run it, and be sure to check this box :
 ### 2 - Installing discord.py :  
 Discord.py is the library that allow py-DMUD to interact with the discord API.  
 It is the only needed library and you **MUST** install it for py-DMUD to work.  
-If you didn't forget to check the bow at step 1, it should be as simple as  
+If you didn't forget to check the box at step 1, it should be as simple as  
 typing `pip instal discord.py` in your terminal :  
 ![](https://cdn.discordapp.com/attachments/574664170209804331/719725695584174110/unknown.png)  
 
