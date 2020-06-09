@@ -17,7 +17,7 @@ typing `pip instal discord.py` in your terminal :
 
 ### 3 - Creating a discord bot :  
 Go to https://discord.com/developers/applications , login with your discord account  
-then click on "New application", Name how you want, this is **not** going to be your  
+then click on "New application", Name it how you want, this is **not** going to be your  
 bot pseudo.  
 When your application is created, click on it, then go in the "bot" pannel then click  
 on "add bot" :  
