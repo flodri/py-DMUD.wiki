@@ -37,7 +37,8 @@ Then Copy the generated link and use it to invite your bot.
 Go to https://github.com/flodri/py-DMUD  
 Then click "Clone or dowload", then "Download ZIP" :  
 ![](https://cdn.discordapp.com/attachments/574664170209804331/719726400483098665/unknown.png)  
-Once you have the .zip extract it to the location of your choice, you should have something like this :  
+Once you have the .zip, extract it to the location of your choice.  
+You should have something like this :  
 ![](https://cdn.discordapp.com/attachments/574664170209804331/719731164415262810/unknown.png)  
 Go edit the init.py file with the IDE of your choice, then paste your bot TOKEN here :  
 ![](https://cdn.discordapp.com/attachments/574664170209804331/719731737063587876/unknown.png)  
