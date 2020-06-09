@@ -25,9 +25,8 @@ with explanations of what they do (and sometimes how to modify them) :
 - "**help**" : return a link to the default command list of py-DMUD  
 
 - "**north/east/south/west/up**" and all abbreviations : if possible, move the player in said direction  
-   TODO
 
-### admins commands : ###  
+### admins server commands : ###  
   
 - "**!quit**" : Disconnect your bot  
   
