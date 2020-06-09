@@ -38,13 +38,13 @@ Go to https://github.com/flodri/py-DMUD
 Then click "Clone or dowload", then "Download ZIP" :  
 ![](https://cdn.discordapp.com/attachments/574664170209804331/719726400483098665/unknown.png)  
 Once you have the .zip extract it to the location of your choice, you should have something like this :  
-![](https://cdn.discordapp.com/attachments/574664170209804331/719731164415262810/unknown.png)
+![](https://cdn.discordapp.com/attachments/574664170209804331/719731164415262810/unknown.png)  
 Go edit the init.py file with the IDE of your choice, then paste your bot TOKEN here :  
 ![](https://cdn.discordapp.com/attachments/574664170209804331/719731737063587876/unknown.png)  
 You can then close the file.  
 Next, go edit the admins file, and add your full discord pseudo, like this :  
-![](https://cdn.discordapp.com/attachments/574664170209804331/719732134012780584/unknown.png)
-You will be able to add other admins with the "!admin pseudo" command after.
+![](https://cdn.discordapp.com/attachments/574664170209804331/719732134012780584/unknown.png)  
+You will be able to add other admins with the "!admin pseudo" command after.  
 
 ### 4 - Running py-DMUD :  
 If you followed all of the previous step, you now just have to double click on MAIN.py  
