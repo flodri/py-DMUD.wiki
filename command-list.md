@@ -44,8 +44,7 @@ with explanations of what they do (and sometimes how to modify them) :
   
 - "**!look inst,x,y,z**" : return what a player would see of the room  
 
-- "**!map inst**" : return a top-down view of the instance, if it can't be send to discord (because of the size)  
-                    it will print it on the console.
+- "**!map inst**" : return a top-down view of the instance, if it can't be send to discord (because of the size) it will print it on the console.  
 
 - "**!del inst,x,y,z**" : delete a room and all exits leading to it  
   
