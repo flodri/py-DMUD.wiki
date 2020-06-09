@@ -31,7 +31,7 @@ This being said, copy it, you will need it for the next step.
 If you want to invite your bot into a server, go into the OAuth2 pannel, then check  
 the Bot box in scope, then check the permissions you want to give it.  
 For py-DMUD it must at least be : Send Messages, Embed Link, Read Messages History, Add Reactions  
-Then Copy the generated link and use it to invit your bot.  
+Then Copy the generated link and use it to invite your bot.  
 
 ### 3 - Installing py-DMUD :  
 Go to https://github.com/flodri/py-DMUD  
