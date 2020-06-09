@@ -23,8 +23,8 @@ When your application is created, click on it, then go in the "bot" pannel then 
 on "add bot" :  
 ![](https://cdn.discordapp.com/attachments/574664170209804331/719728097167016016/unknown.png)  
 Once your bot is created, on the same page you will be able to give it a profile picture
-or change it's pseudo.
-Still on that page, you should see a "Token" section :  
+or change it's pseudo.  
+On the same page, you should see a "Token" section :  
 ![](https://cdn.discordapp.com/attachments/574664170209804331/719728870378569870/unknown.png)  
 Make to sure **keep it secret**, since **anyone with it can** take **control** of **your bot** !  
 This being said, copy it, you will need it for the next step.  
