@@ -45,6 +45,7 @@ Go edit the init.py file with the IDE of your choice, then paste your bot TOKEN 
 You can then close the file.  
 Next, go edit the admins file, and add your full discord pseudo, like this :  
 ![](https://cdn.discordapp.com/attachments/574664170209804331/719732134012780584/unknown.png)  
+(don't forget the " arround your pseudo !)
 You will be able to add other admins with the "!admin pseudo" command after.  
 
 ### 4 - Running py-DMUD :  
