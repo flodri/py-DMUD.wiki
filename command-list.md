@@ -2,6 +2,8 @@ py-DMUD come with a few basic commands, here is the full list
 with explanations of what they do (and sometimes how to modify them) :
 
 ### in-game commands : ###  
+They are destined to be typed in private message with the bot (hence why there is no prefix), to play.  
+
 - "**link start**" : it's the login command  
 
 - "**logout**" : disconnect the player  
@@ -27,6 +29,7 @@ with explanations of what they do (and sometimes how to modify them) :
 - "**north/east/south/west/up**" and all abbreviations : if possible, move the player in said direction  
 
 ### admins server commands : ###  
+They are destined to be typed in a server channel, note that you don't need to have a game character to be an admin.  
   
 - "**!quit**" : Disconnect your bot  
   
